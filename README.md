@@ -14,7 +14,7 @@ Claude와 함께 아이디어를 바로 동작하는 프로그램으로 만드�
 | | 프로젝트 | 소개 | |
 |---|---|---|---|
 | 🃏 | **[ASHEN TABLE · 재의 식탁](https://github.com/jkmoon-hub/ashen-table)** | 달과 계약한 자들의 다크 판타지 카드 배틀. 스토리 2시즌, 카드 110장+ | [▶ 플레이](https://jkmoon-hub.github.io/ashen-table/) |
-| ⛏️ | **[ENDLESS DUNGEON](https://github.com/jkmoon-hub/endless-delve)** | 스킬·아이템·보스가 매판 블록으로 새로 조립되는 던전 액션 로그라이크. 영웅 3명, PC·폰 | [▶ 플레이](https://jkmoon-hub.github.io/endless-delve/) |
+| ⛏️ | **[THREE HERO DUNGEON](https://github.com/jkmoon-hub/endless-delve)** | 스킬·아이템·보스가 매판 블록으로 새로 조립되는 던전 액션 로그라이크. 영웅 3명, PC·폰 | [▶ 플레이](https://jkmoon-hub.github.io/endless-delve/) |
 | ✨ | **[별빛 마도사 · 잃어버린 새벽](https://github.com/jkmoon-hub/starlight-mage)** | 움직이면 마법이 자동으로 나가는 픽셀 아트 액션 | [▶ 플레이](https://jkmoon-hub.github.io/starlight-mage/) |
 
 ## 🛠️ 도구
